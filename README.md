@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ali Emre Güşlü 👋
 
-<!--
-**AliEmre007/AliEmre007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend and DevOps-focused Software Engineer based in Türkiye.
 
-Here are some ideas to get you started:
+I build secure, scalable software systems using Java, TypeScript, and PHP, with a focus on backend engineering, cloud infrastructure, and production operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Engineering Focus
+
+- Backend development with **Java / Spring Boot**, **TypeScript / Node.js**, and **PHP**
+- REST APIs, relational databases, database design, and transaction-safe systems
+- Docker, Linux, CI/CD, AWS, Kubernetes, and observability
+- Authentication, authorization, security, and resilient system design
+- Fintech, healthcare, enterprise software, and operationally reliable web platforms
+
+## Current Projects
+
+- **PayLedger** — Production-style fintech wallet and ledger platform
+- **DevOps TaskBoard** — TypeScript API platform demonstrating CI/CD, Docker, Nginx, PostgreSQL, Redis, monitoring, backup, and rollback
+- **Healthcare Platform** — Secure hospital management system with FHIR-inspired API design
+- **Video Forgery Detection Research** — Temporal manipulation detection using DINOv3-based feature analysis
+
+## What I Value
+
+- Clean architecture and maintainable code
+- Security and correctness over shortcuts
+- Observable, deployable, and recoverable systems
+- Understanding engineering trade-offs before selecting tools
+
+## Connect
+
+- LinkedIn: [aliemreguslu](https://www.linkedin.com/in/aliemreguslu)
+- GitHub: [AliEmre007](https://github.com/AliEmre007)
